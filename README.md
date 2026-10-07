@@ -1,3 +1,5 @@
+Install: `git clone https://github.com/szkuds/GasFraction.git && cd GasFraction && uv sync`
+
 # gasfrac
 
 Gas fraction, and how it varies across the frame, from bright-field images of a
